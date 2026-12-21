@@ -71,7 +71,7 @@ export default hopeTheme({
       // Whatsapp: "https://example.com",
       // Youtube: "https://example.com",
       // Zhihu: "https://example.com",
-      GitHub: "https://zhengtianqi.github.io",
+      GitHub: "https://github.com/Zhengtianqi",
     },
   },
 
